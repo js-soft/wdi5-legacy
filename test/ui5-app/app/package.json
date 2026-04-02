@@ -15,7 +15,7 @@
   "devDependencies": {},
   "dependencies": {
     "cordova-android": "^9.0.0",
-    "cordova-electron": "^2.0.0",
+    "cordova-electron": "^4.0.0",
     "cordova-ios": "^6.1.1",
     "cordova-plugin-whitelist": "^1.3.4",
     "cordova-plugin-wkwebviewxhrfix": "^0.1.0",
