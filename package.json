@@ -88,7 +88,7 @@
     "appium-doctor": "^1.16.0",
     "browserstack": "^1.6.1",
     "browserstack-local": "^1.4.8",
-    "chromedriver": "^97.0.4",
+    "chromedriver": "^119.0.1",
     "cordova": "^11.0.0",
     "fs-extra": "^10.0.0",
     "git-cz": "^4.8.0",
